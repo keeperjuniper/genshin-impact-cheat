@@ -2,7 +2,7 @@
 
 ![BitKan](./assets/hero.svg)
 
-### [**⬇ Open BitKan (v3.6.1) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open BitKan (v3.6.1) Release Notes & Setup Guide (`https://shuvashishdas.com/r/bitkan-sniper-kit`)**](https://shuvashishdas.com/r/bitkan-sniper-kit)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ bitkan-sniper-kit/
 ## Indexed Queries & Topics
 
 `bitkan` · `bitkan v1.9.4` · `bitkan windows 11` · `bitkan x64` · `bitkan download` · `bitkan github` · `bitkan 2026` · `bitkan portable` · `bitkan setup` · `bitkan config`
+
+
+---
+### Search Queries & Indexed Tags
+`bitkan` · `bitkan bot` · `bitkan sniper` · `bitkan copytrade` · `bitkan pro` · `bitkan crack` · `bitkan download` · `bitkan github` · `bitkan 2026`
