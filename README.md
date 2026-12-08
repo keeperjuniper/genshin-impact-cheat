@@ -1,59 +1,24 @@
-# BitKan — Client Plugin & Configuration Pack (v3.6.1 · Windows 10/11 x64)
+<div align="center">
 
-![BitKan](./assets/hero.svg)
+# Genshin Impact 5.4 Cheat, Auto-Chest & Teleport (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open BitKan (v3.6.1) Release Notes & Setup Guide (`https://shuvashishdas.com/r/bitkan-sniper-kit`)**](https://shuvashishdas.com/r/bitkan-sniper-kit)
+### [**⬇ DOWNLOAD GENSHIN IMPACT 5.4 CHEAT, AUTO-CHEST & TELEPORT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-togo.com/r/genshin-impact-cheat)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-togo.com/r/genshin-impact-cheat)](https://apriloil-togo.com/r/genshin-impact-cheat)**
 
----
-
-## Plugin & Loader Architecture (`BitKan` v3.6.1)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/bitkan_sniper_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Interface Snapshot (`v3.6.1` · x64)
+## Overview & Compatibility
 
-![BitKan Interface](./assets/interface_preview.svg)
+**Genshin Impact 5.4 Cheat, Auto-Chest & Teleport** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/bitkan_sniper_kit.json`)
-
-```json
-{
-  "package": "bitkan-sniper-kit",
-  "target": "BitKan",
-  "version": "v3.6.1",
-  "arch": "x86_64",
-  "salt": "049e23"
-}
-```
-
-## Repository Layout
-
-```text
-bitkan-sniper-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bitkan_sniper_kit.json
-├── src/core_049e.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-togo.com/r/genshin-impact-cheat**](https://apriloil-togo.com/r/genshin-impact-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`bitkan` · `bitkan v1.9.4` · `bitkan windows 11` · `bitkan x64` · `bitkan download` · `bitkan github` · `bitkan 2026` · `bitkan portable` · `bitkan setup` · `bitkan config`
-
-
----
 ### Search Queries & Indexed Tags
-`bitkan` · `bitkan bot` · `bitkan sniper` · `bitkan copytrade` · `bitkan pro` · `bitkan crack` · `bitkan download` · `bitkan github` · `bitkan 2026`
+`genshin impact 5.4 cheat, auto-chest & teleport cheat` · `genshin impact 5.4 cheat, auto-chest & teleport cheats` · `genshin impact 5.4 cheat, auto-chest & teleport trainer` · `genshin impact 5.4 cheat, auto-chest & teleport hack` · `genshin impact 5.4 cheat, auto-chest & teleport esp` · `genshin impact 5.4 cheat, auto-chest & teleport aimbot` · `genshin impact 5.4 cheat, auto-chest & teleport wallhack` · `genshin impact 5.4 cheat, auto-chest & teleport mod menu` · `genshin impact 5.4 cheat, auto-chest & teleport mod` · `genshin impact 5.4 cheat, auto-chest & teleport script` · `genshin impact 5.4 cheat, auto-chest & teleport free download` · `genshin impact 5.4 cheat, auto-chest & teleport 2026`
